@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advertisement</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Tajawal', sans-serif; }
+
+    .bg-decor {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+      background: radial-gradient(circle at top left, #f6eee8 0%, transparent 60%),
+                  radial-gradient(circle at bottom right, #718a7d 0%, transparent 60%);
+    }
+
+    .glow {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.25;
+    }
+  </style>
+</head>
+<body class="bg-black text-white">
+
+<div class="bg-decor">
+  <span class="glow" style="width:300px;height:300px;top:10%;left:20%;background:#f6eee8;"></span>
+  <span class="glow" style="width:260px;height:260px;bottom:15%;right:25%;background:#718a7d;"></span>
+  <span class="glow" style="width:200px;height:200px;top:50%;right:10%;background:#718a7d;"></span>
+</div>
+
+
+<section class="w-full flex justify-center mt-10">
+  <img src="https://cdn.discordapp.com/attachments/1442193139468079206/1445103630507311134/ee59da7a963e2a19042a6852c9fbb92a.webp?ex=692f2122&is=692dcfa2&hm=9b9d13c6248c66721f00d4016ec2c59c2b0b9a8f968f45aafc219353778c4f1e&" 
+       class="w-40 h-40 rounded-full border-4 border-white shadow-2xl object-cover" />
+</section>
+
+<section class="max-w-3xl mx-auto py-14 px-6">
+  <div class="rounded-2xl p-6 hover:bg-white/5 duration-200 mx-auto text-center bg-[#111214]/60 backdrop-blur-xl border border-white/10 shadow-lg">
+    <img src="https://cdn.discordapp.com/ephemeral-attachments/1443670198858289294/1443672566614065282/image.png?ex=692e899a&is=692d381a&hm=034805d0b03e02a31cd87a16424c1e5ac7b914ef5762ae640b594b6f573f66a3&" 
+         class="rounded-xl max-w-sm w-full mx-auto mb-4 shadow-xl">
+    <p class="text-center text-gray-300 text-2xl font-bold">Mj_Notify</p>
+  </div>
+</section>
+
+<section class="max-w-3xl mx-auto py-14 px-6">
+  <div class="rounded-2xl p-6 hover:bg-white/5 duration-200 mx-auto text-center bg-[#111214]/60 backdrop-blur-xl border border-white/10 shadow-lg">
+    <img src="https://cdn.discordapp.com/attachments/1416070771754795079/1418544255273533562/image.png?ex=692ebf49&is=692d6dc9&hm=5da02a3aa83c00029e2dec4d3d385e7588443f5e00414aadcd81c361a0daabba&"
+         class="rounded-xl max-w-sm w-full mx-auto mb-4 shadow-xl">
+    <p class="text-center text-gray-300 text-2xl font-bold">7med</p>
+  </div>
+</section>
+
+<section class="max-w-md mx-auto py-6 px-6 text-center">
+  <a href="https://discord.gg/nBnDuvvU5E"
+     target="_blank"
+     class="rounded-xl p-6 hover:bg-white/5 duration-200 block mx-auto bg-[#111214]/80 backdrop-blur-xl border border-white/10 shadow-md">
+      <h4 class="text-2xl font-bold mb-1">Discord</h4>
+      <p class="text-gray-400">Click to join the Discord server</p>
+  </a>
+</section>
+
+<footer class="text-center py-8 text-gray-500 border-t border-white/10">
+  © 2025 — Eagle Store
+</footer>
+
+</body>
+</html>
